@@ -17,3 +17,11 @@ composer require agencycoda/mia-finder-mezzio
     $app->route('/mia-finder/move-item', [\Mia\Auth\Handler\AuthHandler::class, \Mia\Finder\Handler\MoveItemHandler::class], ['GET', 'POST', 'OPTIONS', 'HEAD'], 'mia-finder.move-item');
     $app->route('/mia-finder/remove/{id}', [\Mia\Auth\Handler\AuthHandler::class, \Mia\Finder\Handler\RemoveHandler::class], ['GET', 'DELETE', 'OPTIONS', 'HEAD'], 'mia-finder.remove');
 ```
+## Branches
+
+| Branch | PHP | Composer constraint |
+|---|---|---|
+| `main` | 8.5 | `dev-main` |
+| `v3` | 8.3 | `v3.x-dev` |
+| `v2` | 7.3+ | `v2.x-dev` |
+| `php73` | 7.3+ | `dev-php73` |
